@@ -33,6 +33,22 @@ const projects = [
     borderHover: "hover:border-emerald-500/50",
     tag: "Embodied AI",
   },
+  {
+    codename: "ColonoWorld",
+    title: "Colonoscopy World Model",
+    description:
+      "A camera-controlled colonoscopy world model that generates full cecum-to-rectum procedures from a commanded scope trajectory and a 3D colon tube, placing polyps, instruments, and irrigation where and when needed.",
+    status: "Released",
+    statusStyle: "bg-emerald-400/20 text-emerald-300 border border-emerald-400/30",
+    href: "https://aidaslab.github.io/ColonoWorld/",
+    external: true,
+    gradient: "from-[#0f172a] via-[#3b1626] to-[#4a1d2e]",
+    accentColor: "text-rose-300",
+    dotColor: "bg-rose-400",
+    arrowColor: "text-rose-300 group-hover:text-white",
+    borderHover: "hover:border-rose-500/50",
+    tag: "Medical AI",
+  },
 ];
 
 export default function FlagshipSection() {
@@ -50,7 +66,7 @@ export default function FlagshipSection() {
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
           {projects.map((p) => {
             const CardWrapper = p.href
               ? ({ children }) => (
