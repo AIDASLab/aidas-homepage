@@ -1,6 +1,6 @@
 ---
 title: "5 papers have been accepted to ICLR 2027!"
-date: "2026-12-17"
+date: "2026-12-16"
 summary: "5 papers have been accepted to ICLR 2027!"
 ---
 
