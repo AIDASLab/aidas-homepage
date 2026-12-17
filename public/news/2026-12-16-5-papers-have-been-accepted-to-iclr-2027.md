@@ -5,7 +5,7 @@ summary: "5 papers have been accepted to ICLR 2027!"
 ---
 
 <div style="text-align: center;">
-  <img src="https://upload.wikimedia.org/wikipedia/en/5/5a/International_Conference_on_Learning_Representations.svg" alt="ICLR 2027" style="display: inline-block; width: 560px; height: 220px; max-width: 100%; object-fit: contain;" />
+  <img src="/news/figs/iclr-logo.svg" alt="ICLR 2027" style="display: inline-block; width: 560px; height: 220px; max-width: 100%; object-fit: contain;" />
 </div>
 
 We are pleased to share that five papers from our lab have been accepted to The Fifteenth International Conference on Learning Representations (ICLR 2027):
