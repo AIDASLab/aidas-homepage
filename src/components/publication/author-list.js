@@ -57,7 +57,7 @@ export default function AuthorList({ authors }) {
         return (
           <Fragment key={`${author}-${idx}`}>
             {idx > 0 && ', '}
-            {isMember ? <span className="font-semibold text-slate-800">{author}</span> : author}
+            {isMember ? <span className="font-medium text-slate-800">{author}</span> : author}
           </Fragment>
         );
       })}
