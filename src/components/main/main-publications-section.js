@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import ViewMoreButton from '../common/view-more-button';
 import PublicationBadges from '../publication/publication-badges';
+import AuthorList from '../publication/author-list';
 
 function isArxivPreprint(pub) {
   return String(pub?.venue_full || '').toLowerCase().trim() === 'arxiv preprint';
@@ -80,7 +81,7 @@ export default function PublicationsSection() {
                 </h3>
               </div>
               <p className="mt-1 text-sm text-slate-600 leading-snug">
-                {Array.isArray(pub.authors) ? pub.authors.join(', ') : pub.authors}
+                <AuthorList authors={pub.authors} />
               </p>
               <div className="mt-2 flex flex-wrap items-center gap-1.5">
                 {pub.venue && (

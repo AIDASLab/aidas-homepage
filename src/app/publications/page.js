@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import PageLayout from "@/components/layout/page-layout";
 import PublicationBadges from "@/components/publication/publication-badges";
+import AuthorList from "@/components/publication/author-list";
 
 // Dynin-Robotics: restore this field in public/json/publication.json when the NeurIPS page is public.
 // "paper": "https://neurips.cc/virtual/2026/loc/sydney/poster/148952",
@@ -250,7 +251,7 @@ export default function Publications() {
 
                       {paper.authors && (
                         <p className="mt-1 text-sm leading-tight text-slate-600">
-                          {Array.isArray(paper.authors) ? paper.authors.join(", ") : paper.authors}
+                          <AuthorList authors={paper.authors} />
                         </p>
                       )}
 
@@ -313,7 +314,7 @@ export default function Publications() {
 
                       {paper.authors && (
                         <p className="mt-1 text-sm leading-tight text-slate-600">
-                          {Array.isArray(paper.authors) ? paper.authors.join(", ") : paper.authors}
+                          <AuthorList authors={paper.authors} />
                         </p>
                       )}
 

@@ -14,7 +14,7 @@ We are pleased to share that five papers from our lab have been accepted to The 
 
 - **QSpar: Co-Designing Sparse Attention and Quantized Weights for Long-Context Self-Speculative Decoding** — Dogeun Kim*, Jinhyeok Kim, Jaeyoung Do^
 
-- **Dynin-Omni: Omnimodal Unified Large Diffusion Language Model** — Jaeik Kim*, Woojin Kim, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyunggeun Kim, Jaeyoung Do^
+- **Dynin-Omni: Omnimodal Unified Large Diffusion Language Model** — Jaeik Kim*, Woojin Kim, Jihwan Hong, Yejoon Lee, Sieun Hyeon, Mintaek Lim, Yunseok Han, Dogeun Kim, Hoeun Lee, Hyeonggeun Kim, Jaeyoung Do^
 
 - **Where Is the Patient Heading? Multi-Path Forecast-Aware Mortality Prediction in the ICU** — Sunghwan Steve Cho*, Mintaek Lim, Yohan Lee, Taehoon Ko, Jaeyoung Do^
 
